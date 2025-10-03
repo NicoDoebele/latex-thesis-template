@@ -1,0 +1,53 @@
+\begin{titlepage}
+  \centering
+
+  %\IfFileExists{logos/hsrt.pdf}{
+  %  \includegraphics{logos/hsrt.pdf}
+  %}{
+  %  \vspace*{20mm}
+  %}
+
+  \begin{tabular}[t]{lp{0.25\textwidth}r}
+	\includegraphics[width = 0.25\textwidth]{logos/faculty.pdf}
+	&&\includegraphics[width = 0.4\textwidth]{logos/hsrt.pdf}
+  \end{tabular}
+  \vspace{10mm}
+
+  \vspace{5mm}
+  {\huge\MakeUppercase{\getUniversity{}}}\\
+
+  \vspace{5mm}
+  {\large\MakeUppercase{\getFaculty{}}}\\
+
+  \vspace{2mm}
+  {\large Alteburgstraße 150 \\ 72762 Reutlingen}\\
+
+  \vspace{15mm}
+  {\Large \getDoctype{}}\\
+  \vspace{1mm}
+  {\large \getDegree{}}
+
+  \makeatletter
+  \vspace{15mm}
+  {\huge\bfseries \getTitle{}}
+  \makeatother
+
+  \vspace{15mm}
+  \begin{tabular}{l l}
+    Author:          & \getAuthor{} \\
+    Matriculation No.: & 000001\\
+    Address:        & Alteburgstraße 150, 72762 Reutlingen\\
+    \\
+    Supervisor:      & \getSupervisor{} \\
+    Advisor:         & \getAdvisor{} \\
+    Submission Date: & \getSubmissionDate{} \\
+  \end{tabular}
+
+  %\IfFileExists{logos/silhouette.jpeg}{
+  %  \vfill{}
+  %  \includegraphics{logos/silhouette.jpeg}
+  %}{}
+
+  \vfill{}
+  \includegraphics[width = \textwidth]{logos/silhouette.jpeg}
+\end{titlepage}

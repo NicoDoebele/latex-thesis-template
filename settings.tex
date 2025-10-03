@@ -1,0 +1,47 @@
+\PassOptionsToPackage{table,svgnames,dvipsnames}{xcolor}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[sc]{mathpazo} % serif font
+%\usepackage{helvet} % Arial-Like font
+%\renewcommand{\familydefault}{\sfdefault} % Arial-Like font
+\usepackage[ngerman,english]{babel}
+\usepackage[autostyle]{csquotes}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{subfig}
+\usepackage{microtype} 
+
+\usepackage[hidelinks]{hyperref}
+% TODO: Choose a citation style
+\usepackage[backend=biber,style=numeric]{biblatex} % IEEE-Like
+%\usepackage[backend=biber,style=authoryear]{biblatex} % Harvard-Like
+
+\usepackage{xurl}
+
+
+\usepackage{listings}
+
+\usepackage{acronym}
+
+\setlength{\parskip}{1em}
+%\addtolength{\footskip}{5mm}
+
+\bibliography{bibliography}
+
+\setkomafont{disposition}{\normalfont\bfseries} % use serif font for headings
+\linespread{1.15} % adjust line spread for mathpazo font, 1.05, 1.1 or 1.2 is recommended
+% Alternatively: use 1.5 spacing, especially relevent when using an arial-like font
+%\usepackage{setspace}
+%\onehalfspacing
+
+% Add table of contents to PDF bookmarks
+\BeforeTOCHead[toc]{{\cleardoublepage\pdfbookmark[0]{\contentsname}{toc}}}
+
+
+% Set up hyphenation rules for the language package when mistakes happen
+\babelhyphenation[english]{
+an-oth-er
+ex-am-ple
+}
